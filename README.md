@@ -2,7 +2,7 @@
 
 A personal portfolio website built with vanilla HTML, CSS, and JavaScript.
 
-🔗 **Live site:** https://maryamnabeel321.github.io/maryam-cv/
+🔗 **Live site:** (https://maryam123-marham.github.io/Maryam-cv/)
 
 ## About
 
@@ -27,7 +27,7 @@ This site presents my background as a Full Stack Developer, including my experie
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/maryamnabeel321/maryam-cv.git
+   git clone https://github.com/maryam123-marham/Maryam-cv
    ```
 2. Open `index.html` in your browser, or use the VS Code "Live Server" extension for live reload.
 
